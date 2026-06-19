@@ -1,0 +1,9 @@
+[package]
+name = "abi-static-decode"
+version = "0.1.0"
+edition = "2021"
+authors = ["era-litvinova"]
+description = "Decode static ABI return data into typed values"
+license = "MIT"
+
+[dependencies]
